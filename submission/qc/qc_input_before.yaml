@@ -1,0 +1,14 @@
+# First pass (exports/before) measured against the adjudicated reference (work/after):
+#   python -m dms_lab compare --ref work/after --pred work/before --out qc/before_vs_adjudicated.json
+layers:
+  - {name: A_state_frames, sample_n: 1432, confirmed_errors: 1432}   # every visible frame had >=1 wrong field (gaze never set)
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 90}   # 20 missing + 54 status + 18 coord (>tol); 15.0 %
+  - {name: B_events, sample_n: 4, confirmed_errors: 4, critical_unresolved: 0}   # 2 missed eyes_closed, 1 false phone, 1 yawn 9 f late
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+  - "sample_n state = visible frames of the 3 clips (1440 - 8 outside 118..125 on c2)."
+  - "Events: units of compare (1 matched-with-boundary-error + 1 FP + 2 FN); the c1 end-of-clip closure is pending and excluded."

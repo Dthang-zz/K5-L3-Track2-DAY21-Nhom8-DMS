@@ -1,0 +1,66 @@
+{
+  "note": "Automatic flags are review requests, not confirmed label errors. Confirmed errors require reviewer decisions.",
+  "meta": {
+    "rules": [
+      "X_TEMP_COARSE_GRID",
+      "X_TEMP_EVIDENCE_GAP",
+      "X_TEMP_FLICKER",
+      "X_TEMP_NEAR_THRESHOLD"
+    ],
+    "guideline_version": "dms-lab-v1.1",
+    "annotation_version": "0ea365fe6414,485507870746,84dc44dfef82,b85e2c2c925d,d92a82001329,f87003ccc871",
+    "by_modality": {
+      "synthetic_rgb": 5,
+      "simulated_gray": 1
+    },
+    "by_scenario": {
+      "fatigue": 3,
+      "distraction": 1,
+      "occlusion": 2
+    },
+    "by_annotator": "n/a (set annotator_id in assignments.csv)"
+  },
+  "units_checked": {
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1432,
+    "state_frames_unknown_any": 8,
+    "events": 4,
+    "events_confirmed": 3,
+    "events_pending": 1,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
+  },
+  "flags_total": 6,
+  "by_severity": {
+    "blocker": 0,
+    "error": 0,
+    "review": 6
+  },
+  "by_rule": {
+    "X_TEMP_NEAR_THRESHOLD": 6
+  },
+  "by_rule_severity": {
+    "X_TEMP_NEAR_THRESHOLD": {
+      "review": 6
+    }
+  },
+  "by_clip": {
+    "g01-c1": 3,
+    "g01-c2": 1,
+    "g01-c3": 2
+  },
+  "by_modality": {
+    "synthetic_rgb": 5,
+    "simulated_gray": 1
+  },
+  "by_scenario": {
+    "fatigue": 3,
+    "distraction": 1,
+    "occlusion": 2
+  },
+  "confirmed_errors": 0,
+  "blockers": 0,
+  "accuracy": "not_evaluated"
+}

@@ -1,0 +1,14 @@
+# After review/fix (exports/after): every flag of before/after reviewed in qc/review_log.csv,
+# c1 vs c1-r2 disagreements adjudicated frame by frame (qc/agreement.json, report.md section 4).
+layers:
+  - {name: A_state_frames, sample_n: 1432, confirmed_errors: 0}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
+  - {name: B_events, sample_n: 4, confirmed_errors: 0, critical_unresolved: 0}   # eyes_closed 18..33, 278..293, yawn 282..311 confirmed; 468..479 pending
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+  - "Remaining after flags (4 review): 1 pending clip-end event + 3 VISIBILITY_MIN on occluded clusters with reason -> false_positive in review_log."
+  - "Residual risk, not counted as confirmed error: 7/150 c1 landmark coordinates differ >5 px between annotator A and r2 (4.7 %)."

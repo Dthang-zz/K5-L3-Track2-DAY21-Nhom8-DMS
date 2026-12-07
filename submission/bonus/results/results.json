@@ -1,0 +1,192 @@
+{
+  "E1_real": {
+    "clip_versions": 10,
+    "units": {
+      "state": 86,
+      "boundary": 74,
+      "event": 11
+    },
+    "x_recall_localized_rules": {
+      "state": 0.09302325581395349,
+      "boundary": 0.10810810810810811,
+      "event": 0.2727272727272727
+    },
+    "x_coarse_grid_clip_level": {
+      "flagged": 10,
+      "with_boundary_or_event_errors": 10
+    },
+    "review_frames": {
+      "x_localized": 72,
+      "total": 4800
+    },
+    "union_recall_x_plus_baseline": {
+      "state": 0.22093023255813954,
+      "boundary": 0.20270270270270271,
+      "event": 0.45454545454545453
+    },
+    "baseline_recall": {
+      "state": 0.12790697674418605,
+      "boundary": 0.0945945945945946,
+      "event": 0.2727272727272727
+    },
+    "baseline_tp_fp_by_rule": {
+      "UNKNOWN_NO_REASON": {
+        "FP": 110,
+        "TP": 7
+      },
+      "EVENT_UNKNOWN": {
+        "TP": 4,
+        "FP": 16
+      },
+      "EVENT_DURATION": {
+        "TP": 2,
+        "FP": 2
+      },
+      "EVENT_STATE_CONFLICT": {
+        "TP": 3
+      },
+      "EYE_AGGREGATE_MISMATCH": {
+        "TP": 1
+      }
+    },
+    "x_precision_by_rule": {
+      "X_TEMP_NEAR_THRESHOLD": {
+        "TP": 3,
+        "FP": 0,
+        "precision": 1.0
+      },
+      "X_TEMP_COARSE_GRID": {
+        "TP": 10,
+        "FP": 0,
+        "precision": 1.0
+      }
+    }
+  },
+  "E2_seeded": {
+    "clean_reference_flags": [
+      [
+        "X_TEMP_NEAR_THRESHOLD",
+        "g01-c1",
+        18,
+        33
+      ],
+      [
+        "X_TEMP_NEAR_THRESHOLD",
+        "g01-c1",
+        278,
+        293
+      ],
+      [
+        "X_TEMP_NEAR_THRESHOLD",
+        "g01-c1",
+        331,
+        359
+      ],
+      [
+        "X_TEMP_NEAR_THRESHOLD",
+        "g01-c2",
+        267,
+        295
+      ],
+      [
+        "X_TEMP_NEAR_THRESHOLD",
+        "g01-c3",
+        15,
+        29
+      ],
+      [
+        "X_TEMP_NEAR_THRESHOLD",
+        "g01-c3",
+        282,
+        311
+      ]
+    ],
+    "by_defect": {
+      "flicker": {
+        "trials": 40,
+        "detected": 40,
+        "recall": 1.0,
+        "detected_by_new_flag": 40,
+        "flags": {
+          "X_TEMP_FLICKER": {
+            "TP": 40,
+            "TP_new": 40
+          },
+          "X_TEMP_NEAR_THRESHOLD": {
+            "FP": 239
+          },
+          "X_TEMP_EVIDENCE_GAP": {
+            "TP": 1,
+            "TP_new": 1
+          }
+        }
+      },
+      "boundary_shift": {
+        "trials": 40,
+        "detected": 30,
+        "recall": 0.75,
+        "detected_by_new_flag": 30,
+        "flags": {
+          "X_TEMP_NEAR_THRESHOLD": {
+            "FP": 200,
+            "TP": 30,
+            "TP_new": 30
+          }
+        },
+        "by_decision": {
+          "decision_changed": {
+            "trials": 19,
+            "detected": 19
+          },
+          "decision_same": {
+            "trials": 21,
+            "detected": 11
+          }
+        }
+      },
+      "split_event": {
+        "trials": 40,
+        "detected": 40,
+        "recall": 1.0,
+        "detected_by_new_flag": 40,
+        "flags": {
+          "X_TEMP_FLICKER": {
+            "TP": 66,
+            "TP_new": 66
+          },
+          "X_TEMP_NEAR_THRESHOLD": {
+            "FP": 200
+          },
+          "X_TEMP_EVIDENCE_GAP": {
+            "TP": 40,
+            "TP_new": 40
+          }
+        }
+      },
+      "snap_5f": {
+        "trials": 40,
+        "detected": 40,
+        "recall": 1.0,
+        "detected_by_new_flag": 40,
+        "flags": {
+          "X_TEMP_NEAR_THRESHOLD": {
+            "FP": 158,
+            "TP": 65,
+            "TP_new": 63
+          },
+          "X_TEMP_COARSE_GRID": {
+            "TP": 40,
+            "TP_new": 40
+          }
+        }
+      }
+    }
+  },
+  "E3_fixtures_flags": {
+    "fx_clean": 0,
+    "fx_corrupt": 1,
+    "demo_gold": 0,
+    "after": 6
+  },
+  "seed": 21
+}

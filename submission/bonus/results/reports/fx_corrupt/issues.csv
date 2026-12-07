@@ -1,0 +1,2 @@
+issue_id,rule_id,severity,clip_id,source_frame_start,source_frame_end,face_uid,point_id,field,observed,expected,evidence_ref,job_id,review_url,status,reviewer,decision,annotation_version
+X_TEMP_COARSE_GRID-e748411079,X_TEMP_COARSE_GRID,review,fx01,5,105,,,keyframes,"11/14 change points have frame % 5 == 0 (chance 1/5, p=2.0e-05)",boundaries placed frame by frame; re-check every state change at single-frame steps,"change points: 5,9,10,13,30,45,50,60,64,80,90,95,100,105",,,open,,,

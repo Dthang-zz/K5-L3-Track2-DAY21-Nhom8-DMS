@@ -1,0 +1,301 @@
+{
+  "reference": "work/after",
+  "prediction": "work/overlap",
+  "intersect": true,
+  "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
+  "states": {
+    "fields": {
+      "eye_left": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.9416666666666667,
+        "macro_f1": 0.8560251153601538,
+        "per_class_f1": {
+          "closed": 0.8,
+          "half": 0.7936507936507938,
+          "open": 0.9744245524296675
+        },
+        "per_class_recall": {
+          "closed": 0.8363636363636363,
+          "half": 0.7575757575757576,
+          "open": 0.9719387755102041
+        },
+        "cohen_kappa": 0.816468660385088,
+        "confusion": {
+          "closed->closed": 46,
+          "closed->half": 3,
+          "closed->open": 6,
+          "half->closed": 5,
+          "half->half": 25,
+          "half->open": 3,
+          "open->closed": 9,
+          "open->half": 2,
+          "open->open": 381
+        }
+      },
+      "eye_right": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.9458333333333333,
+        "macro_f1": 0.851551982763323,
+        "per_class_f1": {
+          "closed": 0.7835051546391754,
+          "half": 0.7936507936507938,
+          "open": 0.9775
+        },
+        "per_class_recall": {
+          "closed": 0.8085106382978723,
+          "half": 0.7575757575757576,
+          "open": 0.9775
+        },
+        "cohen_kappa": 0.8138980017894422,
+        "confusion": {
+          "closed->closed": 38,
+          "closed->half": 3,
+          "closed->open": 6,
+          "half->closed": 5,
+          "half->half": 25,
+          "half->open": 3,
+          "open->closed": 7,
+          "open->half": 2,
+          "open->open": 391
+        }
+      },
+      "eye": {
+        "n": 472,
+        "excluded_ref_unknown": 8,
+        "unknown_agreement": 8,
+        "agreement": 0.940677966101695,
+        "macro_f1": 0.8505268335732122,
+        "per_class_f1": {
+          "closed": 0.7835051546391754,
+          "half": 0.7936507936507938,
+          "open": 0.9744245524296675
+        },
+        "per_class_recall": {
+          "closed": 0.8085106382978723,
+          "half": 0.7575757575757576,
+          "open": 0.9719387755102041
+        },
+        "cohen_kappa": 0.8014542395288746,
+        "confusion": {
+          "closed->closed": 38,
+          "closed->half": 3,
+          "closed->open": 6,
+          "half->closed": 5,
+          "half->half": 25,
+          "half->open": 3,
+          "open->closed": 7,
+          "open->half": 2,
+          "open->open": 381,
+          "open->unknown": 2
+        }
+      },
+      "mouth": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.9625,
+        "macro_f1": 0.8881713585981744,
+        "per_class_f1": {
+          "closed": 0.9786223277909739,
+          "talk": 0.8695652173913044,
+          "yawn": 0.8163265306122449
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "talk": 0.7692307692307693,
+          "yawn": 0.6896551724137931
+        },
+        "cohen_kappa": 0.8322004272674307,
+        "confusion": {
+          "closed->closed": 412,
+          "talk->closed": 9,
+          "talk->talk": 30,
+          "yawn->closed": 9,
+          "yawn->yawn": 20
+        }
+      },
+      "head": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.7916666666666666,
+        "macro_f1": 0.8837209302325582,
+        "per_class_f1": {
+          "front": 0.8837209302325582
+        },
+        "per_class_recall": {
+          "front": 0.7916666666666666
+        },
+        "cohen_kappa": 0.0,
+        "confusion": {
+          "front->front": 380,
+          "front->unknown": 100
+        }
+      },
+      "gaze": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.0,
+        "macro_f1": 0.0,
+        "per_class_f1": {
+          "road": 0.0
+        },
+        "per_class_recall": {
+          "road": 0.0
+        },
+        "cohen_kappa": 0.0,
+        "confusion": {
+          "road->unknown": 480
+        }
+      },
+      "yawn_event": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.8958333333333334,
+        "macro_f1": 0.945054945054945,
+        "per_class_f1": {
+          "false": 0.945054945054945
+        },
+        "per_class_recall": {
+          "false": 0.8958333333333334
+        },
+        "cohen_kappa": 0.0,
+        "confusion": {
+          "false->false": 430,
+          "false->unknown": 50
+        }
+      },
+      "eyes_closed_event": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.9416666666666667,
+        "macro_f1": 0.8879001789620202,
+        "per_class_f1": {
+          "false": 0.9672897196261682,
+          "true": 0.8085106382978724
+        },
+        "per_class_recall": {
+          "false": 0.9495412844036697,
+          "true": 0.8636363636363636
+        },
+        "cohen_kappa": 0.7018633540372671,
+        "confusion": {
+          "false->false": 414,
+          "false->true": 12,
+          "false->unknown": 10,
+          "true->false": 6,
+          "true->true": 38
+        }
+      },
+      "phone_event": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.0,
+        "macro_f1": 0.0,
+        "per_class_f1": {
+          "false": 0.0
+        },
+        "per_class_recall": {
+          "false": 0.0
+        },
+        "cohen_kappa": 0.0,
+        "confusion": {
+          "false->unknown": 480
+        }
+      }
+    },
+    "frames": 480,
+    "frames_any_error": 480,
+    "frame_error_rate": 1.0
+  },
+  "events": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "boundary_violations": 2,
+    "event_error_rate": 1.0,
+    "n_units": 2,
+    "pairs": [
+      {
+        "clip_id": "g01-c1",
+        "event": "eyes_closed",
+        "ref": [
+          18,
+          33
+        ],
+        "pred": [
+          20,
+          39
+        ],
+        "tiou": 0.6363636363636364,
+        "tiou_frac": "7/11",
+        "start_err": 2,
+        "end_err": 6,
+        "boundary_ok": false
+      },
+      {
+        "clip_id": "g01-c1",
+        "event": "eyes_closed",
+        "ref": [
+          278,
+          293
+        ],
+        "pred": [
+          280,
+          299
+        ],
+        "tiou": 0.6363636363636364,
+        "tiou_frac": "7/11",
+        "start_err": 2,
+        "end_err": 6,
+        "boundary_ok": false
+      }
+    ],
+    "false_positives": [],
+    "false_negatives": [],
+    "excluded": {
+      "ref_pending": 1,
+      "pred_pending": 1
+    },
+    "tiou_threshold": 0.5,
+    "tolerance_frames": 3,
+    "excluded_endpoints": 0
+  },
+  "landmarks": {
+    "faces_ref": 3,
+    "faces_pred_matched": 3,
+    "points_expected": 150,
+    "missing": 0,
+    "status_errors": 0,
+    "evaluable_coords": 150,
+    "within_tolerance": 143,
+    "coord_errors": 7,
+    "point_errors": 7,
+    "point_error_rate": 0.04666666666666667,
+    "nme": 0.00934805487226241,
+    "nme_n": 150,
+    "status_confusion": {
+      "visible->visible": 150
+    },
+    "tolerance_px": {
+      "visible": 5,
+      "occluded": 20
+    },
+    "errors_per_face": {
+      "g01-c1@143": 6,
+      "g01-c1@24": 1,
+      "g01-c1@292": 0
+    }
+  }
+}

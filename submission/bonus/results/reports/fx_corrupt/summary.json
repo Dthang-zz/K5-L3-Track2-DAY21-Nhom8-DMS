@@ -1,0 +1,58 @@
+{
+  "note": "Automatic flags are review requests, not confirmed label errors. Confirmed errors require reviewer decisions.",
+  "meta": {
+    "rules": [
+      "X_TEMP_COARSE_GRID",
+      "X_TEMP_EVIDENCE_GAP",
+      "X_TEMP_FLICKER",
+      "X_TEMP_NEAR_THRESHOLD"
+    ],
+    "guideline_version": "dms-lab-v1.1",
+    "annotation_version": "8f8298d9ae7a,b718f0a7d453",
+    "by_modality": {
+      "synthetic_rgb": 1
+    },
+    "by_scenario": {
+      "fixture": 1
+    },
+    "by_annotator": "n/a (set annotator_id in assignments.csv)"
+  },
+  "units_checked": {
+    "clips": 1,
+    "state_frames": 120,
+    "state_frames_visible": 110,
+    "state_frames_unknown_any": 9,
+    "events": 1,
+    "events_confirmed": 0,
+    "events_pending": 0,
+    "landmark_images": 2,
+    "landmark_faces": 2,
+    "landmark_points": 99
+  },
+  "flags_total": 1,
+  "by_severity": {
+    "blocker": 0,
+    "error": 0,
+    "review": 1
+  },
+  "by_rule": {
+    "X_TEMP_COARSE_GRID": 1
+  },
+  "by_rule_severity": {
+    "X_TEMP_COARSE_GRID": {
+      "review": 1
+    }
+  },
+  "by_clip": {
+    "fx01": 1
+  },
+  "by_modality": {
+    "synthetic_rgb": 1
+  },
+  "by_scenario": {
+    "fixture": 1
+  },
+  "confirmed_errors": 0,
+  "blockers": 0,
+  "accuracy": "not_evaluated"
+}

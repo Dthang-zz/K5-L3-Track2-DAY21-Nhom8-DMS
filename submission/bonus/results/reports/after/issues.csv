@@ -1,0 +1,7 @@
+issue_id,rule_id,severity,clip_id,source_frame_start,source_frame_end,face_uid,point_id,field,observed,expected,evidence_ref,job_id,review_url,status,reviewer,decision,annotation_version
+X_TEMP_NEAR_THRESHOLD-fe9754399b,X_TEMP_NEAR_THRESHOLD,review,g01-c1,331,359,,,mouth,mouth=yawn for 29 f (threshold 30 f -> no event),verify first/last frame one by one: +-1 frame flips the yawn event,frames 329..361,,,open,,,
+X_TEMP_NEAR_THRESHOLD-58bc8c8ab3,X_TEMP_NEAR_THRESHOLD,review,g01-c1,18,33,,,eye,eye=closed for 16 f (threshold 16 f -> event),verify first/last frame one by one: +-1 frame flips the eyes_closed event,frames 16..35,,,open,,,
+X_TEMP_NEAR_THRESHOLD-91554fb8d9,X_TEMP_NEAR_THRESHOLD,review,g01-c1,278,293,,,eye,eye=closed for 16 f (threshold 16 f -> event),verify first/last frame one by one: +-1 frame flips the eyes_closed event,frames 276..295,,,open,,,
+X_TEMP_NEAR_THRESHOLD-ef85b2d04e,X_TEMP_NEAR_THRESHOLD,review,g01-c2,267,295,,,gaze,gaze=phone for 29 f (threshold 30 f -> no event),verify first/last frame one by one: +-1 frame flips the phone event,frames 265..297,,,open,,,
+X_TEMP_NEAR_THRESHOLD-46c77c3b3d,X_TEMP_NEAR_THRESHOLD,review,g01-c3,282,311,,,mouth,mouth=yawn for 30 f (threshold 30 f -> event),verify first/last frame one by one: +-1 frame flips the yawn event,frames 280..313,,,open,,,
+X_TEMP_NEAR_THRESHOLD-d16812b08f,X_TEMP_NEAR_THRESHOLD,review,g01-c3,15,29,,,eye,eye=closed for 15 f (threshold 16 f -> no event),verify first/last frame one by one: +-1 frame flips the eyes_closed event,frames 13..31,,,open,,,
